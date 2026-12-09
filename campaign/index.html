@@ -3,112 +3,163 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f5ec">
-  <meta name="description" content="Two Macs at 28%. One train outlet. Pick a seat and see what ProBattery’s menu bar estimates reveal.">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Two Macs. One outlet. · ProBattery">
-  <meta property="og:description" content="Both batteries say 28%. There are 90 minutes left on the train. Who gets the outlet?">
-  <meta property="og:url" content="https://htmaaa.github.io/battery-time-support/campaign/">
-  <meta property="og:image" content="https://htmaaa.github.io/battery-time-support/campaign/media/spot-cover.jpg">
-  <meta property="og:image:alt" content="Two Macs. One outlet. Two charging cables reach for the same socket.">
-  <meta name="twitter:card" content="summary_large_image">
+  <title>ProBattery 3.0 for Mac — Will your battery last through the meeting?</title>
+  <meta name="theme-color" content="#100f0e">
+  <meta name="description" content="See time to your battery reserve in the Mac menu bar. Watch ProBattery in 15 seconds, try it free for 3 days and activate for $0.">
   <link rel="canonical" href="https://htmaaa.github.io/battery-time-support/campaign/">
-  <link rel="icon" href="media/icon.png">
-  <link rel="stylesheet" href="style.css">
-  <script src="campaign.js" defer></script>
-  <title>Two Macs. One outlet. · ProBattery</title>
+  <link rel="icon" href="https://probattery.app/assets/icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ProBattery">
+  <meta property="og:title" content="ProBattery 3.0 for Mac — Will your Mac last through the meeting?">
+  <meta property="og:description" content="Set a battery reserve. See hours and minutes left in your menu bar. Free 3-day trial by email, then $0 activation.">
+  <meta property="og:url" content="https://htmaaa.github.io/battery-time-support/campaign/">
+  <meta property="og:image" content="https://probattery.app/assets/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ProBattery for Mac with a menu bar countdown to your battery reserve.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://probattery.app/assets/preview.png">
+  <style>
+    *{box-sizing:border-box}
+    :root{color-scheme:dark;--accent:#ffa46d;--line:#ffffff24;--muted:#c7c2bc}
+    body{margin:0;background:#100f0e;color:#fffaf5;font:1rem/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+    h1,h2,p,figure{margin:0}
+    .wrap{width:min(88%,1140px);margin-inline:auto}
+    a{color:inherit;text-underline-offset:.24em}
+    a:hover{color:var(--accent)}
+    button{cursor:pointer;font:inherit;color:inherit}
+    :focus-visible{outline:3px solid #ffeec7;outline-offset:5px}
+    .sky{background:linear-gradient(0deg,#100f0e,transparent 23%),linear-gradient(90deg,#100f0efa 1%,#100f0ed9 27%,#100f0e44 60%,transparent),url("https://probattery.app/assets/dusk.webp") 60% center/cover}
+    header,nav,.brand,.actions,footer,.film,.button{display:flex;align-items:center}
+    header,footer{justify-content:space-between}
+    header{padding:24px 0;border-bottom:1px solid var(--line)}
+    nav{gap:32px;font-weight:550;font-size:.95rem}
+    nav a,.brand,.actions a,.button,footer a{text-decoration:none}
+    .brand{gap:9px;font-size:1.32rem;letter-spacing:-.045em;font-weight:720}
+    nav a:last-child{border:1px solid #ffffff65;border-radius:32px;padding:9px 19px;background:#100e0e50}
+    .hero{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:3%;padding:clamp(44px,5vw,72px) 0 clamp(56px,6vw,92px)}
+    .label{color:var(--accent);font-weight:650;font-size:.95rem;letter-spacing:.02em}
+    h1,h2{font-weight:730;line-height:1.03;letter-spacing:-.058em;text-wrap:balance}
+    h1{font-size:clamp(3.2rem,6.35vw,5.8rem);margin:20px 0 24px}
+    h1 span{color:var(--accent)}
+    .intro{max-width:26em;font-size:clamp(1.07rem,1.52vw,1.3rem);line-height:1.52;color:#eee9e3;letter-spacing:-.012em}
+    .actions{gap:24px;margin:32px 0 16px;flex-wrap:wrap}
+    .button,.film{justify-content:center;font-weight:650;gap:10px;min-height:50px;letter-spacing:-.013em}
+    .button{background:var(--accent);color:#241608;padding:0 23px;border-radius:30px;width:fit-content}
+    .button:hover{color:#100f0e;background:#ffbe93}
+    .film svg{width:24px;height:24px}
+    .fine{font-size:.93rem;color:var(--muted)}
+    .app{position:relative;width:min(100%,clamp(314px,27vw,374px));justify-self:center}
+    .app img{width:100%;height:auto;display:block;border-radius:5.2%/3.6%;box-shadow:0 0 0 1px #ffffff50,0 24px 70px #000a}
+    .tabs{position:absolute;inset:28.5% 4.75% 66%;display:flex}
+    .tabs button{flex:1;border:0;background:transparent;border-radius:8px;padding:0}
+    .tabs button:hover{box-shadow:0 0 0 2px #ffe8cd}
+    .tabs button:focus-visible{outline-offset:1px}
+    .performance{border-block:1px solid var(--line);background:#191715}
+    .stats{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:5%;padding-block:60px;align-items:center}
+    h2{font-size:clamp(2rem,3.2vw,3.1rem)}
+    .stats p{color:var(--muted);margin-top:12px;max-width:25em}
+    .stat{border-left:1px solid var(--line);padding-left:clamp(20px,3vw,52px)}
+    .stat b{display:block;font-size:clamp(3rem,5vw,4.6rem);letter-spacing:-.06em;color:var(--accent);line-height:1.1}
+    .stat strong{display:block;font-size:1.12rem;letter-spacing:-.02em;margin:5px 0}
+    .stat span{color:var(--muted);font-size:.93rem}
+    .method{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem;margin-top:15px}
+    .offer{text-align:center;padding-block:clamp(60px,8vw,112px)}
+    .offer p{max-width:33em;font-size:1.1rem;line-height:1.6;color:var(--muted);margin:20px auto 25px}
+    .offer .button{margin:auto}
+    footer{border-top:1px solid var(--line);color:var(--muted);padding:26px 0 36px;gap:20px;flex-wrap:wrap;font-size:.93rem}
+    footer span{margin-right:auto}
+    dialog{padding:0;border:1px solid var(--line);border-radius:20px;background:#141311;color:white;width:min(90vw,43vh,460px);max-height:95vh}
+    dialog::backdrop{background:#050403d9;backdrop-filter:blur(9px)}
+    dialog div{display:flex;align-items:center;justify-content:space-between;padding:6px 8px 6px 16px;font-weight:600}
+    dialog button{border:none;background:transparent;font-size:1.7rem;line-height:1;width:40px;height:40px}
+    video{display:block;width:100%;aspect-ratio:9/16;background:black}
+    body:has(dialog[open]){overflow:hidden}
+    @media(max-width:950px){.wrap{width:91%}.actions{gap:17px}.button{padding:0 17px}.stats{gap:26px}.stat{padding-left:19px}.stat span{font-size:.85rem}}
+    @media(max-width:800px){
+      .wrap{width:89%}header{padding:16px 0}.brand{font-size:1.15rem;gap:5px}.brand img{width:38px;height:38px}nav{font-size:.85rem}nav a:first-child{display:none}nav a:last-child{padding:8px 14px}
+      .sky{background:linear-gradient(0deg,#100f0e,transparent 15%),linear-gradient(#100f0e 25%,#100f0eeb 36%,transparent 69%),url("https://probattery.app/assets/dusk.webp") 74% bottom/auto 70% no-repeat,#100f0e}
+      .hero{grid-template-columns:1fr;gap:46px;text-align:center;padding:50px 0 65px}
+      h1{font-size:clamp(3.1rem,11.5vw,5rem);margin:15px 0 20px}
+      .intro{max-width:25em;margin:auto}.actions{justify-content:center;margin:24px auto 14px;font-size:.93rem}.fine{font-size:.85rem}
+      .app{width:min(93%,340px)}.stats{grid-template-columns:1fr 1fr;gap:26px 12px;padding:42px 0}
+      .stats>div:first-child{grid-column:1/-1}.stat{padding:0;border:none}.stat b{font-size:3.2rem}.stat strong{font-size:1rem}
+      .method{margin:0}.offer p{font-size:1rem}footer{gap:12px 22px}footer span{width:100%}
+    }
+    @media(max-width:400px){.actions{gap:5px;flex-direction:column}.fine{font-size:.81rem}.stat span{font-size:.78rem}}
+  </style>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to campaign</a>
-  <header class="mast wrap">
-    <a class="brand" href="./"><img src="media/icon.png" width="36" height="36" alt="">ProBattery</a>
-    <nav aria-label="Main"><a href="#films">Films</a><a href="https://probattery.app/">Try free for 3 days</a></nav>
-  </header>
   <main id="main">
-    <section class="hero wrap" aria-labelledby="headline">
-      <div class="lead">
-        <h1 id="headline">Two Macs.<br><em>One outlet.</em></h1>
-        <p>Both batteries say <strong>28%.</strong><br>There are <strong>90 minutes</strong> left on the train.</p>
-      </div>
-      <div class="game">
-        <div id="question">
-          <h2>Who gets the outlet?</h2>
-          <div class="choices" role="group" aria-label="Choose which Mac to plug in" hidden>
-            <button type="button" data-seat="window">Window seat</button>
-            <button type="button" data-seat="aisle">Aisle seat</button>
-          </div>
-          <noscript><p>The window seat needs it. Its Mac has 1 hour 1 minute left. The aisle seat has 2 hours 15 minutes.</p></noscript>
-        </div>
-        <div class="result" id="result" hidden>
-          <h2 id="answer" tabindex="-1" aria-describedby="feedback"></h2>
-          <p id="feedback"></p>
-          <div class="readings">
-            <figure><figcaption>Window seat</figcaption><img src="media/window-menu.png" width="222" height="60" alt="1 hour 1 minute remaining, 28 percent"></figure>
-            <figure><figcaption>Aisle seat</figcaption><img src="media/aisle-menu.png" width="238" height="60" alt="2 hours 15 minutes remaining, 28 percent"></figure>
-          </div>
-          <p class="fine">Illustrative readings. Runtime changes with workload.</p>
-          <div class="result-actions">
-            <button type="button" class="share" id="copy-challenge">Copy challenge link</button>
-            <button type="button" class="replay" id="replay">Choose again</button>
-          </div>
-          <p class="fine" id="share-status" role="status"></p>
-          <input type="url" id="share-address" aria-label="Campaign link to copy" readonly hidden>
-        </div>
-      </div>
-      <div class="hero-art"><img src="media/outlet.webp" width="1254" height="1254" alt="A cobalt cable and an ivory cable reach for one USB-C outlet on a yellow surface." fetchpriority="high"></div>
-    </section>
-    <section class="feature" aria-labelledby="time-title">
-      <div class="feature-inner wrap">
-        <div class="feature-copy">
-          <h2 id="time-title">An hour left<br><em>looks like this.</em></h2>
-          <p>ProBattery estimates how long your Mac can keep going. Plug in and it shows the time to full. Pick your warning time and the menu bar timer pulses, then stays red. With Reduce Motion on, it turns red immediately.</p>
-        </div>
-        <figure class="alert">
-          <img src="media/alert-menu.png" width="176" height="60" alt="Menu bar with the timer and 1 hour in red, followed by 28 percent in white.">
-          <figcaption>Low-time warning set to 60 minutes</figcaption>
-        </figure>
-      </div>
-    </section>
-    <section id="films" class="films wrap" aria-labelledby="film-title">
-      <h2 id="film-title">See it <em>in action.</em></h2>
-      <p><a href="https://probattery.app/assets/probattery.mp4">Watch ProBattery 3.0 in 15 seconds</a> · <a href="https://probattery.app/">Get the free 3-day trial by email</a></p>
-      <p>The two films below show Battery Time, the earlier name for ProBattery.</p>
-      <div class="screenings">
-        <figure>
-          <video controls playsinline preload="none" poster="media/spot-cover.jpg" aria-label="Play the 25-second campaign film Who gets the outlet?">
-            <source src="media/film.mp4" type="video/mp4">
-            <a href="media/film.mp4">Watch the campaign film</a>
-          </video>
-          <figcaption><div><span class="runtime">25 seconds</span><h3>Who gets the outlet?</h3></div><div class="film-links"><a href="media/vertical.mp4">Portrait film</a><a href="media/poster.jpg" download="Who Gets the Outlet.jpg">Get the poster</a></div></figcaption>
-          <details><summary>Read the film</summary><p>Two Macs have 28% left on a train with 90 minutes to go. The window seat’s menu bar reads 1 hour 1 minute. The aisle seat’s reads 2 hours 15 minutes. Give the outlet to the window seat. A minute later its timer pulses and turns red. The figures in this film are from the earlier Battery Time 1.8 test.</p></details>
-        </figure>
-        <figure>
-          <video controls playsinline preload="none" poster="media/demo-cover.jpg" aria-label="Play the 59-second Battery Time feature demo">
-            <source src="media/demo.mp4" type="video/mp4">
-            <a href="media/demo.mp4">Watch the feature demo</a>
-          </video>
-          <figcaption><div><span class="runtime">59 seconds</span><h3>A tour of Battery Time</h3></div></figcaption>
-          <details><summary>Read the feature tour</summary><p>See the time left on battery and the time to a full charge. Choose an analog timer, digital time, or both. Add battery percentage, power and the refresh interval to the menu bar. Choose whole or decimal numbers. At the 60-minute warning, the timer pulses and settles red.</p><p>The small desktop widget shows the analog timer. Medium shows digital time. Large adds power and stored energy when available. You can also add a Control Center control, hide the settings window and start Battery Time at login. Readings stay on your Mac.</p></details>
-        </figure>
-      </div>
-    </section>
-    <section class="footprint" aria-labelledby="cost">
-      <div class="footprint-inner wrap">
+    <div class="sky">
+      <header class="wrap">
+        <a class="brand" href="https://probattery.app/"><img src="https://probattery.app/assets/icon.png" width="46" height="46" alt="">ProBattery</a>
+        <nav aria-label="Main"><a href="#performance">Performance</a><a href="https://probattery.app/#activate">Activate for $0</a></nav>
+      </header>
+      <section class="hero wrap" aria-labelledby="headline">
         <div>
-          <h2 id="cost">How much power<br><em>does it use?</em></h2>
-          <p>With Auto refresh, the ProBattery menu bar app averaged 0.144 mW of CPU power and 14.7 MB of RAM. Refreshing every second averaged 0.367 mW and 15.3 MB.</p>
-          <p>We ran three paired tests of ProBattery 3.0 build 22 on an M4 Max Mac Studio with simulated battery readings. These measurements cover the app’s menu bar process. We didn’t measure extra MacBook runtime. <a href="https://probattery.app/#performance">See the test details</a>.</p>
+          <p class="label">ProBattery 3.0 &nbsp;·&nbsp; macOS 26 or later</p>
+          <h1 id="headline">65% left.<br><span>Will it last?</span></h1>
+          <p class="intro">ProBattery shows the time left until your MacBook reaches the reserve you choose. In this example, you’ll finish a three-hour meeting with 36 minutes to spare.</p>
+          <div class="actions" id="films">
+            <a class="button" href="https://probattery.app/#waitlist">Try free for 3 days</a>
+            <a class="film" href="https://probattery.app/assets/probattery.mp4"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 7.5 17 12l-7 4.5Z" fill="currentColor"/></svg>Watch 15 seconds</a>
+          </div>
+          <p class="fine">Private download by email &nbsp;·&nbsp; No card required</p>
         </div>
-        <dl>
-          <div><dt>CPU power on Auto vs. one-second refresh</dt><dd>61% <span>less</span></dd></div>
-          <div><dt>RAM on Auto vs. one-second refresh</dt><dd>4% <span>less</span></dd></div>
-        </dl>
+        <figure class="app" aria-label="Explore ProBattery with example readings">
+          <img id="screen" src="https://probattery.app/assets/Unplugged.webp" width="1170" height="1698" fetchpriority="high" alt="At 65% charge, ProBattery estimates 3 hours 36 minutes until the 5% reserve, with 36 minutes to spare.">
+          <div class="tabs" role="group" aria-label="Preview a dashboard view">
+            <button aria-label="Overview" aria-pressed="true" data-view="Unplugged"></button>
+            <button aria-label="Plan" aria-pressed="false" data-view="Plan" data-alt="The charging plan estimates 18 more minutes on power for three hours of use."></button>
+            <button aria-label="History" aria-pressed="false" data-view="PopulatedHistory" data-alt="Activity history shows how runtime varies between reading, browsing, video calls and editing."></button>
+          </div>
+        </figure>
+      </section>
+    </div>
+    <section class="performance" id="performance" aria-labelledby="resource-title">
+      <div class="wrap stats" id="cost">
+        <div><h2 id="resource-title">Lighter on Auto.</h2><p>When power use settles, ProBattery checks less often. Here’s how Auto compared with refreshing every second.</p></div>
+        <div class="stat"><b>61%</b><strong>less CPU power</strong><span>0.144 vs. 0.367 mW</span></div>
+        <div class="stat"><b>4%</b><strong>less RAM</strong><span>14.7 vs. 15.3 MB</span></div>
+        <div class="method">We measured the ProBattery 3.0 menu bar process (build 22) in three paired tests on an M4 Max Mac Studio using simulated battery readings. These averages don’t measure extra MacBook battery life.</div>
       </div>
+    </section>
+    <section class="wrap offer" aria-labelledby="trial-title">
+      <h2 id="trial-title">Three days free. Then $0.</h2>
+      <p>Request your trial by email. The three days start when you first open ProBattery. To keep using it for free, choose “Remove donation” at activation to clear the optional $5 tip.</p>
+      <a class="button" href="https://probattery.app/#waitlist">Get ProBattery for Mac</a>
     </section>
   </main>
-  <footer class="wrap">
-    <div class="closing"><div class="product"><img src="media/icon.png" width="60" height="60" alt=""><div><h2>ProBattery</h2><p>For Mac notebooks with a built-in battery.<br>Requires macOS 26 or later.</p></div></div><div class="price"><strong>$0</strong><span>Activation after 3 days<br><a href="https://probattery.app/#activate">Donation optional</a></span></div></div>
-    <nav class="legal" aria-label="Support and privacy"><a href="../">App support</a><a href="https://probattery.app/privacy">Website edition privacy</a></nav>
-  </footer>
+  <footer class="wrap"><span>© 2026 Haitham Arshid</span><a href="https://probattery.app/">ProBattery.app</a><a href="../">Support</a><a href="https://probattery.app/privacy">Privacy</a></footer>
+  <dialog aria-labelledby="movie-title">
+    <div><span id="movie-title">ProBattery in 15 seconds</span><button type="button" aria-label="Close video">×</button></div>
+    <video controls playsinline preload="none" aria-label="ProBattery for Mac demo"></video>
+  </dialog>
+  <script>
+    const screenImage = document.querySelector('#screen');
+    const originalAlt = screenImage.alt;
+    const tabs = document.querySelectorAll('[data-view]');
+    tabs.forEach(tab => tab.addEventListener('click', () => {
+      screenImage.src = 'https://probattery.app/assets/' + tab.dataset.view + '.webp';
+      screenImage.alt = tab.dataset.alt || originalAlt;
+      tabs.forEach(item => item.setAttribute('aria-pressed', String(item === tab)));
+    }));
+    const modal = document.querySelector('dialog');
+    const video = modal.querySelector('video');
+    const film = document.querySelector('.film');
+    if (modal.showModal) film.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      modal.showModal();
+      video.src = film.href;
+      video.play().catch(() => {});
+    });
+    modal.querySelector('button').addEventListener('click', () => modal.close());
+    modal.addEventListener('click', event => {
+      if (event.target === modal) modal.close();
+    });
+    modal.addEventListener('close', () => video.pause());
+  </script>
 </body>
 </html>
