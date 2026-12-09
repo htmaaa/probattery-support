@@ -2,11 +2,11 @@
 
 Will your MacBook last through the meeting? Choose a battery reserve and see how much time you have left in the menu bar. Set a finish time in **Plan** to check whether you’ll need your charger.
 
-**[Get the free 3-day trial by email](https://probattery.app/)** · [Try the meeting demo](https://probattery.app/#demo) · [Watch the 15-second video](https://htmaaa.github.io/probattery-support/campaign/)
+**[Try free for 3 days](https://probattery.app/#trial)** · [Try the meeting demo](https://probattery.app/#demo) · [Watch the 15-second video](https://htmaaa.github.io/probattery-support/campaign/)
 
-The website edition runs on macOS 26 or later. After the trial, [activate your Mac for $0](https://probattery.app/#activate). The suggested $5 tip is optional. Choose **Remove donation** to skip PayPal.
+Request the download by email for macOS 26 or later. Your 72-hour trial starts when you first open ProBattery. Then [activate your Mac for $0](https://probattery.app/#activate). The suggested $5 tip is optional. Choose **Remove tip** to skip PayPal.
 
-[![ProBattery for Mac, showing the battery runtime estimate](https://probattery.app/assets/preview.png)](https://probattery.app/)
+[![ProBattery for Mac, showing the battery runtime estimate](https://probattery.app/assets/preview.png?v=12)](https://probattery.app/)
 
 ## Support
 
