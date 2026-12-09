@@ -4,7 +4,8 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light dark" />
-  <title>ProBattery support</title>
+  <title>ProBattery for Mac · Support and free trial</title>
+  <meta name="description" content="See how long your MacBook can run before it reaches your battery reserve. Get ProBattery for macOS 26 or later, set up alerts and find support." />
   <style>
     :root { color-scheme: light dark; font: 17px/1.55 system-ui; }
     body { margin: 0; }
@@ -15,11 +16,30 @@
     a { color: LinkText; }
     code { overflow-wrap: anywhere; font-size: .87em; }
     li { margin-block: .35rem; }
+    .trial { margin: 1.25rem 0 1.6rem; padding: 1.1rem 1.25rem; border-left: .25rem solid #df641c; background: #fff5ea; color: #2f2119; border-radius: .2rem .8rem .8rem .2rem; }
+    .trial h2 { margin-top: 0; }
+    .trial a { color: #873400; font-weight: 600; }
+    .trial .get { display: inline-block; margin-right: 1rem; padding: .5rem .9rem; background: #9e3700; color: white; border-radius: .5rem; text-decoration: none; }
+    .trial a:hover { text-decoration: underline; }
+    .trial a:focus-visible { outline: .15rem solid currentColor; outline-offset: .2rem; }
+    .trial .get:focus-visible { outline-color: #df641c; }
+    .trial footer { display: flex; flex-wrap: wrap; align-items: center; row-gap: .65rem; }
+    @media (prefers-color-scheme: dark) {
+      .trial { background: #2c211b; color: #fff1e3; }
+      .trial a { color: #ffb37d; }
+      .trial .get { color: #251508; background: #ffac70; }
+    }
   </style>
 </head>
 <body>
 <main>
   <h1>ProBattery support</h1>
+  <section class="trial" aria-labelledby="trial-title">
+    <h2 id="trial-title">Will your MacBook last through the meeting?</h2>
+    <p>Choose how much battery you want to keep in reserve. Your Mac’s menu bar shows the estimated time left before you reach that reserve.</p>
+    <p>Request a free 3-day trial by email for macOS 26 or later. After the trial, activate for $0. The suggested $5 tip is optional.</p>
+    <footer><a class="get" href="https://probattery.app/">Get the free trial</a><a href="https://probattery.app/#demo">Try the meeting demo</a></footer>
+  </section>
   <p>Battery Time is called ProBattery in version 3.0. If you use an earlier version, search for Battery Time in Applications, Control Center and the widget gallery.</p>
   <p>For questions, bug reports and feature requests, visit <a href="https://github.com/htmaaa/battery-time-support/issues">ProBattery on GitHub Issues</a>. Issues are public. For private questions, email <a href="mailto:BatteryTime@ProManage.pro">BatteryTime@ProManage.pro</a>.</p>
   <p>When reporting a battery reading, include your Mac model, macOS version and whether the power adapter was connected. Keep serial numbers and personal details out of public issues.</p>
@@ -43,7 +63,9 @@
     <li><code>~/Library/Containers/pro.promanage.batterytime.controls</code></li>
     <li><code>~/Library/Group Containers/V845XPT23P.pro.promanage.batterytime.shared</code></li>
   </ul>
-  <p><a href="privacy.html">ProBattery privacy policy</a></p>
+  <h2>Privacy by edition</h2>
+  <p>Downloaded from probattery.app? Daily battery summaries stay off unless you agree to share them. Change your choice in <strong>General → Share battery usage</strong>. <a href="https://probattery.app/privacy">Website edition privacy</a></p>
+  <p>The Mac App Store edition processes battery readings on your Mac. <a href="privacy.html">Mac App Store privacy</a></p>
 </main>
 </body>
 </html>
