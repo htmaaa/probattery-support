@@ -6,6 +6,8 @@
   <meta name="color-scheme" content="light dark" />
   <title>ProBattery for Mac · Support and free trial</title>
   <meta name="description" content="See how long your MacBook can run before it reaches your battery reserve. Get ProBattery for macOS 26 or later, set up alerts and find support." />
+  <link rel="canonical" href="https://htmaaa.github.io/probattery-support/" />
+  <link rel="icon" href="https://probattery.app/assets/icon.png" />
   <style>
     :root { color-scheme: light dark; font: 17px/1.55 system-ui; }
     body { margin: 0; }
@@ -15,6 +17,7 @@
     p { margin: .3rem 0 .85rem; }
     a { color: LinkText; }
     code { overflow-wrap: anywhere; font-size: .87em; }
+    summary { cursor: pointer; font-weight: 600; }
     li { margin-block: .35rem; }
     .trial { margin: 1.25rem 0 1.6rem; padding: 1.1rem 1.25rem; border-left: .25rem solid #df641c; background: #fff5ea; color: #2f2119; border-radius: .2rem .8rem .8rem .2rem; }
     .trial h2 { margin-top: 0; }
@@ -40,8 +43,7 @@
     <p>Request a free 3-day trial by email for macOS 26 or later. After the trial, activate for $0. The suggested $5 tip is optional.</p>
     <footer><a class="get" href="https://probattery.app/">Get the free trial</a><a href="https://probattery.app/#demo">Try the meeting demo</a></footer>
   </section>
-  <p>Battery Time is called ProBattery in version 3.0. If you use an earlier version, search for Battery Time in Applications, Control Center and the widget gallery.</p>
-  <p>For questions, bug reports and feature requests, visit <a href="https://github.com/htmaaa/battery-time-support/issues">ProBattery on GitHub Issues</a>. Issues are public. For private questions, email <a href="mailto:BatteryTime@ProManage.pro">BatteryTime@ProManage.pro</a>.</p>
+  <p>For questions, bug reports and feature requests, visit <a href="https://github.com/htmaaa/probattery-support/issues">ProBattery on GitHub Issues</a>. Issues are public. For private questions, email <a href="mailto:ProBattery@ProManage.pro">ProBattery@ProManage.pro</a>.</p>
   <p>When reporting a battery reading, include your Mac model, macOS version and whether the power adapter was connected. Keep serial numbers and personal details out of public issues.</p>
   <h2>Reading the estimate</h2>
   <p>On a Mac with a built-in battery, the main estimate shows how long you can work before you reach your chosen minimum, or how long it will take to charge fully. The analog timer has a short hour hand and a long minute hand. Power in watts is the current rate of energy use. Stored energy in a large desktop widget is shown in watt-hours.</p>
@@ -58,11 +60,14 @@
   <p>Open Control Center, choose <strong>Edit Controls</strong> and search for ProBattery. To add a desktop widget, Control-click the desktop, choose <strong>Edit Widgets</strong> and search for ProBattery. macOS schedules Control Center and widget updates separately from the app’s menu bar refresh interval.</p>
   <h2 id="remove-data">Remove saved readings and settings</h2>
   <p>To reset all local data, turn off Start at login, remove the app’s widgets and controls, and quit the app. In Finder, choose <strong>Go → Go to Folder</strong>. For each location below, move only the listed folder to the Trash if it exists. This removes saved readings and choices for this app on this Mac.</p>
+  <details>
+    <summary>Show the three macOS folder paths</summary>
   <ul>
     <li><code>~/Library/Containers/pro.promanage.batterytime</code></li>
     <li><code>~/Library/Containers/pro.promanage.batterytime.controls</code></li>
     <li><code>~/Library/Group Containers/V845XPT23P.pro.promanage.batterytime.shared</code></li>
   </ul>
+  </details>
   <h2>Privacy by edition</h2>
   <p>Downloaded from probattery.app? Daily battery summaries stay off unless you agree to share them. Change your choice in <strong>General → Share battery usage</strong>. <a href="https://probattery.app/privacy">Website edition privacy</a></p>
   <p>The Mac App Store edition processes battery readings on your Mac. <a href="privacy.html">Mac App Store privacy</a></p>
